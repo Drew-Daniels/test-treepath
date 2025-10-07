@@ -8,24 +8,15 @@ importers:
 
   .:
     dependencies:
-      object-treeify:
-        specifier: ^5.0.1
-        version: 5.0.1
       to-path-tree:
         specifier: ^1.2.3
         version: 1.2.3
 
 packages:
 
-  object-treeify@5.0.1:
-    resolution: {integrity: sha512-aDGtugyvfo11wpiectzpyikBzV2iBhyp9Z8xnRE6Z67VH+wbmkLzCh7bC6rfi7RzgEVprKYf0GeqksHrMobdJg==}
-    engines: {node: '>= 20'}
-
   to-path-tree@1.2.3:
     resolution: {integrity: sha512-/gNcxlwe7qxIRrUM4QO/rryLyow26fMDYkEfof7NlCVkrP9WGcFfOhtKEHqFnlilBl17Iwk/IQVDr1GINYQplQ==}
 
 snapshots:
-
-  object-treeify@5.0.1: {}
 
   to-path-tree@1.2.3: {}

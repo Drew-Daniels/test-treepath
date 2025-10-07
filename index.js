@@ -1,16 +1,14 @@
 import { pathToTree } from 'to-path-tree'
 
 const paths = [
-  'src/index.ts',
-  'src/a/index.ts',
-  'src/a/b/index.ts',
-  'src/a/b/d/index.ts',
-  'src/foo.ts',
-  'src/b/index.js',
-  'src/b/c/index.ts',
-  'a/index.ts',
-  'a/b.ts',
-  'a/b/index.js'
+  "features/step_definitions/healthcheck-steps.ts",
+  "features/healthcheck.feature",
+  // NOTE: When including this file path, runtime error occurs
+  // ".gitignore",
+  "README.md",
+  "cucumber.js",
+  "package-lock.json",
+  "package.json",
 ]
 
 const tree = pathToTree(paths)
