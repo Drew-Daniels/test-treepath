@@ -5,7 +5,7 @@ const paths = [
   "features/healthcheck.feature",
   // NOTE: When including this file path, runtime error occurs
   // BUG: https://github.com/alexzhang1030/to-path-tree/issues/113
-  // ".gitignore",
+  ".gitignore",
   "README.md",
   "cucumber.js",
   "package-lock.json",

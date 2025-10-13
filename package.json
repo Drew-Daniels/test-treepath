@@ -12,6 +12,6 @@
   "license": "ISC",
   "packageManager": "pnpm@10.18.1",
   "dependencies": {
-    "to-path-tree": "^1.2.3"
+    "to-path-tree": "^1.2.4"
   }
 }

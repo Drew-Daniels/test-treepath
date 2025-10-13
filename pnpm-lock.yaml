@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       to-path-tree:
-        specifier: ^1.2.3
-        version: 1.2.3
+        specifier: ^1.2.4
+        version: 1.2.4
 
 packages:
 
-  to-path-tree@1.2.3:
-    resolution: {integrity: sha512-/gNcxlwe7qxIRrUM4QO/rryLyow26fMDYkEfof7NlCVkrP9WGcFfOhtKEHqFnlilBl17Iwk/IQVDr1GINYQplQ==}
+  to-path-tree@1.2.4:
+    resolution: {integrity: sha512-CwZS2v23tKnvJYcRdj8UiRYYVSzqptYuPiMADS3EA4dnoV1DbFDvziDMq+FKEOtZ6wcPvF6ab5MWIs259mtg8w==}
 
 snapshots:
 
-  to-path-tree@1.2.3: {}
+  to-path-tree@1.2.4: {}
